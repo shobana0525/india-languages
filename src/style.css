@@ -1,0 +1,366 @@
+/* Reset */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000000; /* whole page black */
+  color: #ffffff;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #ff9800; /* orange title */
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* Language list container */
+.language-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+/* Individual language item */
+.language-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background-color: #1a1a1a; /* dark grey/black box */
+  color: #ccc; /* language text color default */
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid #333;
+  font-size: 18px;
+}
+
+/* Hover effect */
+.language-item:hover {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+/* Selected language */
+.language-item.selected {
+  background-color: #ff9800; /* orange when selected */
+  color: #000000;
+  font-weight: bold;
+}
+
+/* Language logo/icon */
+.language-item img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+/* English name below native name */
+.language-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.language-text span {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+/* Continue button */
+.continue-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff9800; /* orange button */
+  color: #000000;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.continue-btn:hover {
+  background-color: #e68900;
+}
+.language-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* space between name and letter */
+  gap: 15px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  color: #ccc;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 2px solid #333;
+  font-size: 18px;
+}
+
+.language-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.language-text span {
+  font-size: 14px;
+  color: #aaaaaa;
+}
+
+/* Language “logo” as a circle with letter */
+.language-logo {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.language-item.selected .language-logo {
+  background-color: #ff9800; /* orange circle when selected */
+  color: #000;
+}
+.user-input {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.user-input label {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.user-input input, .user-input select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #333;
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.user-input input::placeholder {
+  color: #aaa;
+}
+/* Whole Auth page background */
+.container {
+  background-color: #1e1e1e;  /* Dark grey background */
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Heading */
+.container h1 {
+  color: #ff9800;  /* Orange */
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.user-input {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  gap: 10px;
+}
+
+.user-input label {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.user-input input,
+.user-input select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background-color: #2a2a2a;
+  color: #ffffff;
+}
+
+/* Proceed button */
+.continue-btn {
+  background-color: #ff9800;
+  color: black;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 300px;
+}
+
+.continue-btn:hover {
+  background-color: #e68900;
+}
+
+/* Forgot password link */
+.forgot-link {
+  margin-top: 5px;
+  text-align: right;
+}
+
+.forgot-link a {
+  color: #ccc;  /* Light grey/white */
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+/* Toggle signup/login */
+.toggle-auth p {
+  margin-top: 20px;
+  color: #aaa;
+}
+
+.toggle-auth span {
+  color: #ff9800;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Social login buttons */
+.social-login {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.google-btn, .cognito-btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  width: 300px;
+}
+
+.google-btn {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.cognito-btn {
+  background-color: #232f3e; /* AWS Cognito dark theme */
+  color: #ffffff;
+}
+.language-container {
+  background-color: #000; /* Pure black */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+.app-logo {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+.language-title {
+  color: #ff9800; /* Orange */
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* Language List */
+.language-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Language item */
+.language-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 280px;
+  padding: 15px;
+  border-radius: 12px;
+  background: none;  /* remove box outline */
+  cursor: pointer;
+  color: #fff;
+  transition: background 0.3s, color 0.3s;
+}
+
+.language-item:hover {
+  background: #1a1a1a;
+}
+
+.language-item.selected {
+  background: #ff9800;
+  color: black;
+}
+
+/* Text styles */
+.lang-texts {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.native {
+  font-size: 18px;
+}
+
+.english {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Circular logo */
+.lang-logo {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Continue button */
+.continue-btn {
+  margin-top: 30px;
+  background-color: #ff9800;
+  color: black;
+  padding: 12px 40px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.continue-btn:disabled {
+  background: #666;
+  cursor: not-allowed;
+}
